@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "goit-ds-hw-03"
+version = "0.1.0"
+description = ""
+authors = ["Hanna <anna.potolok@gmail.com>"]
+#readme = "README.md"
+package-mode = false
+[tool.poetry.dependencies]
+python = ">=3.12"
+pymongo = "^4.15.1"
+sqlalchemy = "^2.0.43"
+requests = "^2.32.5"
+lxml = "^6.0.2"
+bs4 = "^0.0.2"
+python-dotenv = "^1.1.1"
+
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
